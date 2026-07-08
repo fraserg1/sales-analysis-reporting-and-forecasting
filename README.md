@@ -1,5 +1,6 @@
 # Sales Analysis Reporting and Forecasting
 A full project analysing the drivers of sales and changing trends for a global manufacturer. Includes Market Basket Analysis and Sales Forecasting
+<hr size="10">
 
 ## 🎯 Business Problem
 
@@ -10,9 +11,11 @@ understand and monitor **key trends** and **drivers of sales** over time.  The g
 ## 📁 Repository Structure
 | File | Description | 
 | --- | --- |
-| Row 1 Cell 1 | Row 1 Cell 2 | 
-| Row 2 Cell 1 | Row 2 Cell 2 |
-| Row 2 Cell 1 | Row 2 Cell 2 |
+| Sales channels analysis report.pdf | The full report for the project. Covers all the of the insights found from visualisations and stastical analysis, including Market Basket Analysis and Forecasting| 
+| Sales channels Dashboard.pbix | The Saved Dashbaord on PowerBI |
+| Market Basket Analysis.ipynb | Notebook file showing how the Market basket analysis was performed |
+| Forecasting [online-US].ipynb | Notebook file showing how the Forecasting data for US online sales data was created |
+| Forecasting [online-US].ipynb | Notebook file showing how the Forecasting data for US online sales data was created |
 
 ## ⚒️ Tools & Programming Languages
 - SQL (Microsoft SQL Server)
@@ -20,4 +23,9 @@ understand and monitor **key trends** and **drivers of sales** over time.  The g
 - Python
 - MS Office
 
+## 🔑 Key Insights
+- There is a clear shift to Online seen in 2013, between May and July, where number of transactions increased
+exponentially by +370%. The sudden shift was due to the introduction of new product categories (Clothing and
+Accessories) and also a new Bike Subcategory (Touring Bikes).
+- And Bike products are the biggest drivers of profit representing 86% and 85% of sales and profit respectively.
 
