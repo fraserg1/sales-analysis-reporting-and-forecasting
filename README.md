@@ -11,7 +11,7 @@ understand and monitor **key trends** and **drivers of sales** over time.  The g
 ## 📁 Repository Structure
 | File | Description | 
 | --- | --- |
-| Sales channels analysis report.pdf | The full report for the project. Covers all the of the insights found from visualisations and stastical analysis, including Market Basket Analysis and Forecasting| 
+| Sales channels analysis report.pdf | The full report for the project. Covers all the of the insights and recommendations found from the visualisations and statistical analysis, including Market Basket Analysis and Forecasting| 
 | Sales channels Dashboard.pbix | The Saved Dashbaord on PowerBI |
 | Market Basket Analysis.ipynb | Notebook file showing how the Market basket analysis was performed |
 | Forecasting [online-US].ipynb | Notebook file showing how the Forecasting data for US online sales data was created |
