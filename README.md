@@ -1,5 +1,5 @@
 # Sales Analysis Reporting and Forecasting
-A full project analysing the drivers of sales and changing trends for a global manufacturer. Includes Market Basket Analysis and Sales Forecasting
+A full project analysing the drivers of sales and changing trends for a global manufacturer. Includes a dyanamic BI Dashboard, Market Basket Analysis and Sales Forecasting
 <hr size="10">
 
 ## 🎯 Business Problem
