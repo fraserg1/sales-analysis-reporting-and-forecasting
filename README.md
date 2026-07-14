@@ -16,6 +16,7 @@ understand and monitor **key trends** and **drivers of sales** over time.  The g
 | Market Basket Analysis.ipynb | Notebook file showing how the Market basket analysis was performed |
 | Forecasting [online-US].ipynb | Notebook file showing how the Forecasting data for US online sales data was created |
 | Forecasting [online-United Kingdom].ipynb | Notebook file showing how the Forecasting data for United Kingdom online sales data was created |
+| Images/ | Folder containing dashboard screenshots |
 
 ## ⚒️ Tools & Programming Languages
 - SQL (Microsoft SQL Server)
