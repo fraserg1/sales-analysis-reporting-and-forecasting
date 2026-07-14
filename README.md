@@ -20,8 +20,20 @@ understand and monitor **key trends** and **drivers of sales** over time.  The g
 ## ⚒️ Tools & Programming Languages
 - SQL (Microsoft SQL Server)
 - PowerBI
+- Tableau
 - Python
 - MS Office
+
+##  BI Dashboard
+
+A Sales performance dashboards were created to simplify and visualize KPIs and metrics in a summarized view which allows the business to make easier and quiker decisions.
+To view the dynamic dashboard (created with Tableau), click on this [link](https://public.tableau.com/views/Dashboard_Phase2/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). 
+Below shows what the dashboard looks like:
+
+![dashboard Screenshot 1](images/Sales%20channel%20BI%20Dashboard%201.png)
+
+![dashboard Screenshot 2](images/Sales%20channel%20BI%20Dashboard%202.png)
+
 
 ## 🔑 Key Insights
 - There is a clear shift to Online seen in 2013, between May and July, where number of transactions increased
